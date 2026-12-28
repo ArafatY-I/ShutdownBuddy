@@ -9,7 +9,7 @@ A Flutter Windows desktop app to schedule and control PC power actions (`shutdow
 - **Optional Gemini AI Mode:** Click the **Settings** gear icon in the app and paste a free Gemini API key for smarter multi-layer command parsing.
 - **Manual Controls:** Quick timer buttons (`30m`, `1h`, `2h`), action dropdown, signal file watcher, app/process watcher, and a **Dry Run (Safe Test Mode)** toggle.
 
-## How to Run (Tomorrow's Lesson!)
+## How to Run 
 
 ```powershell
 cd c:\Users\User\Desktop\ShutdownBuddy

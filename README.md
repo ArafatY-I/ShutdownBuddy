@@ -1,5 +1,6 @@
 
-<img width="1268" height="705" alt="image" src="https://github.com/user-attachments/assets/ed88d890-81ee-420b-bd16-b2d3bf3a6d8a" />
+<img width="1258" height="706" alt="image" src="https://github.com/user-attachments/assets/3114c930-194c-4ca2-bb33-bcbe4265891e" />
+
 # ShutdownBuddy
 
 A simple Windows desktop application that makes managing your PC's shutdown easier.
